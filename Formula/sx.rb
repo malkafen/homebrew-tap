@@ -1,28 +1,28 @@
 class Sx < Formula
   desc "SSH connection manager and terminal UI for humans and AI agents"
   homepage "https://github.com/malkafen/sx"
-  version "0.46.0"
+  version "0.47.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/malkafen/sx/releases/download/v0.46.0/sx_darwin_arm64.tar.gz"
-      sha256 "d8eaa20d0893e77ea2535ae21e715ee005f6edc8b845c74f9ef2cd6c9c1828ae"
+      url "https://github.com/malkafen/sx/releases/download/v0.47.0/sx_darwin_arm64.tar.gz"
+      sha256 "6efbcc618b24794cba03d5a0f70e54c0bde06990e55b468566fa00c12aa7b62c"
     end
     on_intel do
-      url "https://github.com/malkafen/sx/releases/download/v0.46.0/sx_darwin_amd64.tar.gz"
-      sha256 "674eba9ea3255677317eeffa576c5c6b4faeb0241d7f0002fcfa77c4f9b46877"
+      url "https://github.com/malkafen/sx/releases/download/v0.47.0/sx_darwin_amd64.tar.gz"
+      sha256 "f5fae4f5febf9f6f559f58cbdb333f6bf8f5bdb71c313146a5ecee6995d20f12"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/malkafen/sx/releases/download/v0.46.0/sx_linux_arm64.tar.gz"
-      sha256 "6a04a9d76e4a27b28e25b58b94b5c5d86a59c6b0f61f6572f54cefe9553feb1b"
+      url "https://github.com/malkafen/sx/releases/download/v0.47.0/sx_linux_arm64.tar.gz"
+      sha256 "53532b51796cd3612780566c179fca7e1be90cef0cf3fd01223aa3e34cf4d0c0"
     end
     on_intel do
-      url "https://github.com/malkafen/sx/releases/download/v0.46.0/sx_linux_amd64.tar.gz"
-      sha256 "1099fd1eec019a8e7bcf7007eeb3307bb85d781d23cdd15bfa4b7560ed1f5875"
+      url "https://github.com/malkafen/sx/releases/download/v0.47.0/sx_linux_amd64.tar.gz"
+      sha256 "484e52df7b6596f1c13d9248a011b3b5142f95f195f16f60e06be7faff44fb82"
     end
   end
 
